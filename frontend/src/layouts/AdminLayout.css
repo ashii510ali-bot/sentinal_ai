@@ -1,0 +1,169 @@
+
+/* ==========================================
+   SENTINELAI ADMIN
+   SHARP VIDEO + WARM OBSIDIAN GLASS THEME
+========================================== */
+
+.admin-layout {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+}
+
+/* ==========================================
+   BACKGROUND VIDEO
+   Keep video sharp and clear
+========================================== */
+
+.admin-video-background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.admin-video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.admin-layout main {
+  position: relative;
+  z-index: 1;
+  color: #FFF7E9;
+}
+
+/* ==========================================
+   TRANSPARENT PAGE WRAPPERS
+========================================== */
+
+.admin-layout main > div:first-child {
+  background-color: transparent;
+}
+
+/* ==========================================
+   WARM OBSIDIAN + GOLD GLASS CARDS
+========================================== */
+
+.admin-layout main [class*="bg-[#211B13]"],
+.admin-layout main [class*="bg-[#211C17]"],
+.admin-layout main [class*="bg-[#2A2116]"],
+.admin-layout main [class*="bg-[#30271F]"] {
+  background: linear-gradient(
+    135deg,
+    rgba(66, 49, 29, 0.78),
+    rgba(35, 29, 22, 0.74)
+  ) !important;
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border-color: rgba(231, 182, 95, 0.35);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 230, 180, 0.08),
+    0 8px 30px rgba(0, 0, 0, 0.22);
+}
+
+/* ==========================================
+   DARK INNER PANELS
+========================================== */
+
+.admin-layout main [class*="bg-[#100F0C]"],
+.admin-layout main [class*="bg-[#090A0C]"] {
+  background: rgba(18, 16, 13, 0.72) !important;
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+/* ==========================================
+   TABLE DESIGN
+========================================== */
+
+.admin-layout main table {
+  background: transparent;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.admin-layout main thead {
+  background: rgba(212, 166, 79, 0.12);
+}
+
+.admin-layout main tbody tr {
+  background: rgba(48, 39, 31, 0.60);
+  transition: background 0.2s ease;
+}
+
+.admin-layout main tbody tr:hover {
+  background: rgba(212, 166, 79, 0.14);
+}
+
+/* ==========================================
+   GOLD BORDERS
+========================================== */
+
+.admin-layout main [class*="border-[#D4A64F]"] {
+  border-color: rgba(231, 182, 95, 0.38);
+}
+
+/* ==========================================
+   CARD HIGHLIGHTS
+========================================== */
+
+.admin-layout main [class*="rounded-"][class*="border"] {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 235, 190, 0.05),
+    0 8px 25px rgba(0, 0, 0, 0.20);
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.admin-layout main input,
+.admin-layout main select,
+.admin-layout main textarea {
+  background-color: rgba(15, 14, 12, 0.82);
+  border-color: rgba(212, 166, 79, 0.30);
+  color: #FFF7E9;
+}
+
+.admin-layout main input::placeholder,
+.admin-layout main textarea::placeholder {
+  color: rgba(255, 247, 233, 0.45);
+}
+
+.admin-layout main input:focus,
+.admin-layout main select:focus,
+.admin-layout main textarea:focus {
+  outline: none;
+  border-color: rgba(231, 182, 95, 0.75);
+  box-shadow: 0 0 0 2px rgba(212, 166, 79, 0.12);
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+.admin-layout ::-webkit-scrollbar {
+  width: 7px;
+}
+
+.admin-layout ::-webkit-scrollbar-thumb {
+  background: rgba(212, 166, 79, 0.50);
+  border-radius: 10px;
+}
+
+.admin-layout ::-webkit-scrollbar-track {
+  background: rgba(9, 10, 12, 0.25);
+}

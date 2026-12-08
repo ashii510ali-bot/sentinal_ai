@@ -1,0 +1,206 @@
+
+@import "tailwindcss";
+
+/* ================= GLOBAL RESET ================= */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #211C17;
+    color: #F4EBDD;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* ================= SELECTION ================= */
+
+::selection {
+  background: #D4A64F;
+  color: #211C17;
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #211C17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #665137;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A64F;
+}
+
+/* ================= PAGE ENTRANCE ANIMATION ================= */
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.65s ease both;
+}
+
+.animate-fade-up-1 {
+  animation: fade-up 0.65s ease 0.10s both;
+}
+
+.animate-fade-up-2 {
+  animation: fade-up 0.65s ease 0.20s both;
+}
+
+.animate-fade-up-3 {
+  animation: fade-up 0.65s ease 0.30s both;
+}
+
+.animate-fade-up-4 {
+  animation: fade-up 0.65s ease 0.40s both;
+}
+
+/* ================= SIDEBAR ENTRANCE ================= */
+
+@keyframes sidebar-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-sidebar-in {
+  animation: sidebar-enter 0.7s ease both;
+}
+
+/* ================= NAVBAR ENTRANCE ================= */
+
+@keyframes navbar-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-navbar-in {
+  animation: navbar-enter 0.6s ease both;
+}
+
+/* ================= MENU ITEM ANIMATION ================= */
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-menu-in {
+  animation: menu-enter 0.5s ease both;
+}
+
+/* ================= SEARCH FOCUS EFFECT ================= */
+
+.search-box:focus-within {
+  border-color: rgba(212, 166, 79, 0.45);
+  background: rgba(212, 166, 79, 0.05);
+  box-shadow: 0 0 18px rgba(212, 166, 79, 0.08);
+}
+
+.search-box:focus-within svg {
+  color: #D4A64F;
+}
+
+/* ================= NOTIFICATION HOVER ================= */
+
+@keyframes bell-ring {
+  0%, 100% {
+    transform: rotate(0);
+  }
+
+  25% {
+    transform: rotate(15deg);
+  }
+
+  50% {
+    transform: rotate(-15deg);
+  }
+
+  75% {
+    transform: rotate(8deg);
+  }
+}
+
+.notification-button:hover svg {
+  animation: bell-ring 0.45s ease;
+}
+
+/* ================= REDUCE MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
